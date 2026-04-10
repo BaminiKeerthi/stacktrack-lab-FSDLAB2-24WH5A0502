@@ -5,12 +5,8 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// In-memory task storage
-let tasks = [
-  { id: '1', title: 'Complete Lab Setup', description: 'Set up the initial React project structure' },
-  { id: '2', title: 'API Integration', description: 'Connect frontend to backend API' },
-  { id: '3', title: 'Task Management', description: 'Implement create, read, update, delete functionality' }
-];
+// In-memory task storage - starts empty
+let tasks = [];
 
 // Get all tasks
 app.get('/api/tasks', (req, res) => {
